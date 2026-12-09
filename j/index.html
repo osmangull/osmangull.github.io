@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trickivo daveti</title>
+<style>:root{color-scheme:dark}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0B2620;color:#FFF6DC;font-family:-apple-system,system-ui,sans-serif;text-align:center}
+main{padding:24px;max-width:360px}h1{color:#F6C945;margin:0 0 8px}.code{font-size:34px;letter-spacing:8px;font-weight:800;background:#FFF6DC;color:#081B17;border-radius:14px;padding:10px 6px;margin:16px 0}
+a.b{display:block;margin:10px 0;padding:14px;border-radius:16px;font-weight:800;text-decoration:none;color:#081B17;background:#B6F04A}a.b.t{background:#F6C945}p{opacity:.8;font-size:14px}</style></head>
+<body><main>
+<h1>Trickivo</h1>
+<p id="msg">Bir arkadaşın seni grubuna çağırdı!</p>
+<div class="code" id="code">------</div>
+<a class="b" id="open" href="#">Uygulamayı aç</a>
+<a class="b t" id="tf" href="https://testflight.apple.com/join/kdBrJRxz">TestFlight ile indir</a>
+<p id="hint">Uygulamayı kurduktan sonra bu bağlantıya tekrar dokun ya da kodu uygulamaya yaz.</p>
+</main>
+<script>
+var TESTFLIGHT="https://testflight.apple.com/join/kdBrJRxz"; // mağazada olunca App Store bağlantısı
+var c=(new URLSearchParams(location.search).get("c")||"").toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,6);
+var tr=(navigator.language||"").slice(0,2)==="tr";
+if(!tr){document.documentElement.lang="en";document.getElementById("msg").textContent="A friend invited you to their group!";
+document.getElementById("open").textContent="Open the app";document.getElementById("tf").textContent="Get it on TestFlight";
+document.getElementById("hint").textContent="After installing, tap this link again or type the code in the app.";}
+document.getElementById("code").textContent=c||"------";
+var scheme="trickivo://join?c="+c;
+document.getElementById("open").href=scheme;
+document.getElementById("tf").href=TESTFLIGHT;
+if(c.length===6){
+  setTimeout(function(){location.href=scheme},300);
+  setTimeout(function(){if(!document.hidden)location.href=TESTFLIGHT},2200);
+}
+</script></body></html>
