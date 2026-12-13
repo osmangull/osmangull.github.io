@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panivo — Destek / Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1b1c20;
+      --muted: #5b606e;
+      --card: #f5f6fa;
+      --border: #e1e4ee;
+      --accent: #d9462f;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121318;
+        --fg: #f0f1f6;
+        --muted: #a4a9ba;
+        --card: #1b1d26;
+        --border: #2c3040;
+        --accent: #ff7a66;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--card);
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 20px 20px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--fg);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    nav a:hover { border-color: var(--accent); color: var(--accent); }
+    main { padding: 12px 20px 56px; max-width: 780px; margin: 0 auto; }
+    section {
+      margin-top: 28px;
+      padding: 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    h1 { font-size: 1.5rem; margin: 0 0 8px; }
+    h2 { font-size: 1.1rem; margin: 20px 0 8px; }
+    p, li { margin: 0 0 10px; }
+    ul { padding-left: 20px; margin: 0 0 12px; }
+    .box {
+      padding: 14px 16px;
+      border-left: 4px solid var(--accent);
+      background: var(--bg);
+      border-radius: 8px;
+      margin: 14px 0;
+    }
+    a { color: var(--accent); }
+    footer {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 20px 36px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <p class="brand">Panivo</p>
+      <nav aria-label="Sayfa bağlantıları">
+        <a href="#tr">Türkçe</a>
+        <a href="#en">English</a>
+        <a href="gizlilik.html">Gizlilik / Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="tr" lang="tr">
+      <h1>Destek</h1>
+      <p>Panivo, aynı odadaki 2-6 arkadaşın 10 saniyelik turlarda işbirliği yaparak krizleri çözdüğü yerel parti oyunudur.</p>
+
+      <h2>Sık Sorulan Sorular</h2>
+      <ul>
+        <li><strong>Yakındaki odalar görünmüyor veya bağlanamıyorum:</strong> Tüm telefonlarda Wi-Fi ve Bluetooth'un açık olduğundan emin olun. iPhone <em>Ayarlar → Panivo → Yerel Ağ</em> izninin açık olması gerekir. Tüm oyuncuların güncel sürümü kullandığını kontrol edin.</li>
+        <li><strong>"Telefonu ters çevir" hareketi algılanmıyor:</strong> Telefonu önce ekranı yukarı bakacak şekilde tutun, ardından ekranı doğrudan yere/masaya bakacak şekilde ters çevirin.</li>
+        <li><strong>Ses veya müzik çıkmıyor:</strong> Telefonunuz sessiz moddaysa ses çalmaz. Uygulama içindeki Ayarlar simgesinden Müzik ve Ses efektleri anahtarlarını da kontrol edin.</li>
+        <li><strong>Reklamsız satın almayı nasıl geri yüklerim?</strong> Yeni bir cihaza geçtiyseniz veya uygulamayı silip yeniden yüklediyseniz, aynı Apple Hesabı ile giriş yapmışken uygulama içindeki <em>Satın alımı geri yükle</em> seçeneğine dokunun.</li>
+        <li><strong>İade talebi:</strong> App Store satın alma iadeleri Apple üzerinden yapılır: <a href="https://reportaproblem.apple.com" rel="noopener noreferrer">reportaproblem.apple.com</a>.</li>
+      </ul>
+
+      <div class="box">
+        <strong>Bize Ulaşın:</strong> Hata bildirimi, öneri veya destek için <a href="mailto:roseappshelp@gmail.com">roseappshelp@gmail.com</a> adresine yazabilirsiniz. iPhone modelinizi, iOS sürümünüzü ve yaşadığınız durumu kısaca eklemeniz yardımcı olur.
+      </div>
+    </section>
+
+    <section id="en" lang="en">
+      <h1>Support</h1>
+      <p>Panivo is a local co-op crisis party game for 2-6 friends in the same room racing a 10-second timer together.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <ul>
+        <li><strong>Nearby rooms don't show up or won't connect:</strong> Make sure Wi-Fi and Bluetooth are enabled on all devices, and check that iPhone <em>Settings → Panivo → Local Network</em> is turned on. Confirm everyone is on the latest version.</li>
+        <li><strong>"Flip Phone" gesture doesn't trigger:</strong> Hold your iPhone screen-up first, then smoothly flip it face-down toward the table or floor.</li>
+        <li><strong>No sound or music:</strong> Panivo stays silent when your iPhone's mute switch is on. Also check the Music and Sound effects toggles inside in-app Settings.</li>
+        <li><strong>How do I restore my Remove Ads purchase?</strong> On a new device or after reinstalling, tap <em>Restore purchase</em> inside the app while signed in to the same Apple Account.</li>
+        <li><strong>Refunds:</strong> App Store refunds are handled by Apple at <a href="https://reportaproblem.apple.com" rel="noopener noreferrer">reportaproblem.apple.com</a>.</li>
+      </ul>
+
+      <div class="box">
+        <strong>Contact Us:</strong> For bug reports, feedback, or support, email <a href="mailto:roseappshelp@gmail.com">roseappshelp@gmail.com</a>. Please include your iPhone model, iOS version, and a short description of the issue.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Panivo · <a href="gizlilik.html">Gizlilik Politikası / Privacy Policy</a> · <a href="mailto:roseappshelp@gmail.com">roseappshelp@gmail.com</a></p>
+  </footer>
+</body>
+</html>

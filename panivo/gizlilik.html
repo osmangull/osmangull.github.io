@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panivo — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1b1c20;
+      --muted: #5b606e;
+      --card: #f5f6fa;
+      --border: #e1e4ee;
+      --accent: #d9462f;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121318;
+        --fg: #f0f1f6;
+        --muted: #a4a9ba;
+        --card: #1b1d26;
+        --border: #2c3040;
+        --accent: #ff7a66;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--card);
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 20px 20px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--fg);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    nav a:hover { border-color: var(--accent); color: var(--accent); }
+    main { padding: 12px 20px 56px; max-width: 780px; margin: 0 auto; }
+    section {
+      margin-top: 28px;
+      padding: 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    h1 { font-size: 1.5rem; margin: 0 0 6px; }
+    h2 { font-size: 1.1rem; margin: 20px 0 8px; }
+    p, li { margin: 0 0 10px; }
+    ul { padding-left: 20px; margin: 0 0 12px; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 16px; }
+    a { color: var(--accent); }
+    footer {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 20px 36px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <p class="brand">Panivo</p>
+      <nav aria-label="Sayfa bağlantıları">
+        <a href="#tr">Türkçe</a>
+        <a href="#en">English</a>
+        <a href="destek.html">Destek / Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="tr" lang="tr">
+      <h1>Gizlilik Politikası</h1>
+      <p class="meta">Son güncelleme: 13 Aralık 2026</p>
+      <p>Bu gizlilik politikası, <strong>Panivo</strong> iOS uygulamasının verileri nasıl işlediğini açıklar. Panivo'yu oynamak için hesap oluşturmanız veya giriş yapmanız gerekmez.</p>
+
+      <h2>1. Cihaz İçi, Yerel Ağ ve Sensör Verileri</h2>
+      <ul>
+        <li><strong>Cihazda saklanan tercihler:</strong> Takma adınız, dil seçiminiz, müzik/ses efekti ayarlarınız, son oynanan senaryo kayıtları (tekrarı azaltmak için) ve oda bağlantısı koptuğunda aynı koltuğa dönebilmeniz için rastgele üretilen cihaz içi oyuncu kimliği yalnızca telefonunuzda (UserDefaults) tutulur.</li>
+        <li><strong>Yerel Ağ (Wi-Fi / Bluetooth):</strong> Panivo, aynı odadaki 2-6 iPhone'u Apple MultipeerConnectivity üzerinden doğrudan bağlar. Takma adınız ve oyun durumu yalnızca aynı odadaki cihazlar arasında şifreli olarak iletilir; oyun sunucusuna gönderilmez.</li>
+        <li><strong>Hareket Sensörü (CoreMotion):</strong> "Telefonu ters çevir" alet hareketini algılamak için cihazın yönelim sensörü yalnızca oyun sırasında anlık olarak okunur; sensör verisi kaydedilmez veya dışarıya aktarılmaz.</li>
+        <li><strong>İçerik paketi yenileme:</strong> Uygulama, güncel kriz senaryosu paketi olup olmadığını kontrol etmek için en fazla günde bir kez Apple CloudKit herkese açık veritabanından salt-okunur kontrol yapabilir. iCloud girişi gerekmez ve kişisel veri gönderilmez.</li>
+      </ul>
+
+      <h2>2. Reklamlar (Google AdMob)</h2>
+      <p>Panivo, ücretsiz sürümde oyun sonu skor ekranından sonra seyrek aralıklarla reklam göstermek için <strong>Google AdMob</strong> kullanır.</p>
+      <ul>
+        <li><strong>Kişiselleştirilmemiş reklam ve takip yok:</strong> Uygulama, iOS Uygulama Takip Şeffaflığı (ATT) izni istemez ve sizi başka uygulamalar ya da web siteleri genelinde takip etmez. Yalnızca kişiselleştirilmemiş reklamlar istenir.</li>
+        <li><strong>AdMob tarafından işlenebilecek veriler:</strong> Reklam sunumu, dolandırıcılık önleme ve hata/performans ölçümü için Google AdMob SDK; cihaz tanımlayıcıları (ATT olmadan sınırlı kapsamda), IP adresi / yaklaşık konum, reklam etkileşim ve kullanım verileri ile çökme/tanılama verilerini işleyebilir.</li>
+        <li>İlgili bölgelerde (ör. AEA/Birleşik Krallık) geçerli yasal onay penceresi gösterilir. Ayrıntılar için: <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Gizlilik Politikası</a>.</li>
+      </ul>
+
+      <h2>3. Uygulama İçi Satın Alma (StoreKit)</h2>
+      <p>Panivo, reklamları kalıcı olarak kaldırmak için isteğe bağlı tek seferlik bir uygulama içi satın alma sunar. Ödeme süreci tamamen Apple (App Store / StoreKit) tarafından yürütülür; geliştirici ödeme bilgilerinize erişmez.</p>
+
+      <h2>4. Çocukların Gizliliği</h2>
+      <p>Panivo hesap istemez ve doğrudan kişisel iletişim bilgisi toplamaz. Bir çocuğa ait kişisel verinin bize iletildiğini düşünüyorsanız aşağıdaki adresten ulaşabilirsiniz.</p>
+
+      <h2>5. Değişiklikler ve İletişim</h2>
+      <p>Bu politika güncellendiğinde en son sürüm bu sayfada yayımlanır. Gizlilik sorularınız için: <a href="mailto:roseappshelp@gmail.com">roseappshelp@gmail.com</a></p>
+    </section>
+
+    <section id="en" lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: December 13, 2026</p>
+      <p>This Privacy Policy explains how the <strong>Panivo</strong> iOS app handles information. No account creation, login, or email address is required to play Panivo.</p>
+
+      <h2>1. On-Device, Local Network &amp; Sensor Data</h2>
+      <ul>
+        <li><strong>Stored on your device:</strong> Your nickname, language choice, music/sound effect preferences, recently played scenario IDs (to avoid repeats), and a randomly generated local player ID (for reconnecting to the same seat) are stored locally on your device (UserDefaults).</li>
+        <li><strong>Local Network (Wi-Fi / Bluetooth):</strong> Panivo connects 2-6 nearby iPhones in the same room directly via Apple MultipeerConnectivity. Your nickname and match state are exchanged only within your encrypted local session and are not sent to a game server.</li>
+        <li><strong>Device Motion (CoreMotion):</strong> Device orientation is read strictly on-device during gameplay to detect the "Flip Phone" tool gesture. Motion data is never stored or transmitted.</li>
+        <li><strong>Scenario pack updates:</strong> At most once per day, the app may perform a read-only check on Apple's public CloudKit database for updated crisis packs. No iCloud sign-in is required and no personal data is sent.</li>
+      </ul>
+
+      <h2>2. Advertising (Google AdMob)</h2>
+      <p>Panivo uses <strong>Google AdMob</strong> to show infrequent ads strictly after the final score screen in the free version.</p>
+      <ul>
+        <li><strong>Non-personalized ads &amp; no tracking:</strong> Panivo does not request App Tracking Transparency (ATT) permission and does not track you across other companies' apps or websites. Only non-personalized ads are requested.</li>
+        <li><strong>Data processed by AdMob:</strong> For ad delivery, fraud prevention, and diagnostics, the Google AdMob SDK may collect device identifiers (without ATT cross-app tracking), IP address / coarse location, ad interaction and usage data, and crash/performance diagnostics.</li>
+        <li>Where required by law (such as the EEA/UK), a consent dialog is displayed. See <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a> for details.</li>
+      </ul>
+
+      <h2>3. In-App Purchases (StoreKit)</h2>
+      <p>Panivo offers an optional one-time in-app purchase to permanently remove ads. All billing is handled exclusively by Apple through StoreKit; the developer never receives your payment details.</p>
+
+      <h2>4. Children's Privacy</h2>
+      <p>Panivo requires no registration and does not directly collect personal contact details. If you believe personal information has been shared with us in error, please contact us.</p>
+
+      <h2>5. Changes &amp; Contact</h2>
+      <p>Any updates to this policy will be posted on this page. For privacy questions, contact us at: <a href="mailto:roseappshelp@gmail.com">roseappshelp@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Panivo · <a href="destek.html">Destek / Support</a> · <a href="mailto:roseappshelp@gmail.com">roseappshelp@gmail.com</a></p>
+  </footer>
+</body>
+</html>

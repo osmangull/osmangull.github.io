@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trickivo — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1b1c20;
+      --muted: #5b606e;
+      --card: #f5f6fa;
+      --border: #e1e4ee;
+      --accent: #1d8a68;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121318;
+        --fg: #f0f1f6;
+        --muted: #a4a9ba;
+        --card: #1b1d26;
+        --border: #2c3040;
+        --accent: #5fe0b5;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--card);
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 20px 20px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--fg);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    nav a:hover { border-color: var(--accent); color: var(--accent); }
+    main { padding: 12px 20px 56px; max-width: 780px; margin: 0 auto; }
+    section {
+      margin-top: 28px;
+      padding: 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    h1 { font-size: 1.5rem; margin: 0 0 6px; }
+    h2 { font-size: 1.1rem; margin: 20px 0 8px; }
+    p, li { margin: 0 0 10px; }
+    ul { padding-left: 20px; margin: 0 0 12px; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 16px; }
+    a { color: var(--accent); }
+    footer {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 20px 36px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <p class="brand">Trickivo</p>
+      <nav aria-label="Sayfa bağlantıları">
+        <a href="#tr">Türkçe</a>
+        <a href="#en">English</a>
+        <a href="destek.html">Destek / Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="tr" lang="tr">
+      <h1>Gizlilik Politikası</h1>
+      <p class="meta">Son güncelleme: 13 Aralık 2026</p>
+      <p>Bu gizlilik politikası, <strong>Trickivo</strong> iOS uygulamasının verileri nasıl işlediğini açıklar. Trickivo'yu kullanmak için hesap açmanız, e-posta adresi veya şifre vermeniz gerekmez; yalnızca seçtiğiniz bir takma adla oynarsınız.</p>
+
+      <h2>1. Grup Oyunu Verileri (Apple iCloud)</h2>
+      <p>Grup oyununu arkadaşlarınız arasında eşitlemek için veriler Apple'ın <strong>iCloud (CloudKit)</strong> hizmetinde, uygulamanın ortak veritabanında tutulur. Bunun için telefonda iCloud oturumu açık olmalıdır. Geliştiricinin ayrı bir oyun sunucusu yoktur.</p>
+      <ul>
+        <li><strong>Saklananlar:</strong> Seçtiğiniz takma ad, isteğe bağlı grup adı ve ödül metni, görev işaretlemeleri, çakozlamalar ve açılış oyları.</li>
+        <li><strong>Şifreleme:</strong> Bu veriler grup kodundan türetilen bir anahtarla şifrelenerek yazılır. Grup kodunu bilen herkes gruba ait verileri okuyabileceği için kodu yalnızca arkadaşlarınızla paylaşın ve gerçek adınızı ya da hassas bilgi yazmayın.</li>
+      </ul>
+
+      <h2>2. Bildirimler, Silme ve Cihazdaki Veriler</h2>
+      <ul>
+        <li><strong>Bildirim sunucusu (Supabase, Sydney, Avustralya):</strong> Bildirim izni verirseniz cihazınızın bildirim adresi (APNs belirteci), grup kodu, grup içindeki sıra numaranız ve dil bilginiz burada saklanır. Bir bildirim gönderilirken bildirimde görünecek grup adı (yoksa grup kodu) sunucudan geçer; saklanmaz. Takma adınız, görevleriniz ve oyunlarınız bu sunucuya gitmez. Bildirim izni vermeseniz de oyun çalışır. 90 gün güncellenmeyen kayıtlar silinir.</li>
+        <li><strong>Gruptan ayrılınca:</strong> <em>Ayarlar → Gruptan çık → Sil ve çık</em> ile sizin iCloud hesabınızın yazdığı oyun kayıtları ve bu cihazın bildirim kaydı silinir. Kurucu grubu kapatırsa grup bilgisi de silinir; diğer üyelerin kendi yazdığı kayıtlar, onlar ayrılana kadar iCloud'da kalabilir.</li>
+        <li><strong>Cihazda saklananlar:</strong> Takma adınız, dil/ses tercihleriniz, grup kodları ve internet yokken bekleyen işlemler; uygulamayı silince kaldırılır.</li>
+        <li>Ek silme talepleri için <a href="mailto:roseappshelp@gmail.com">roseappshelp@gmail.com</a> adresine yazabilirsiniz.</li>
+      </ul>
+
+      <h2>3. Reklamlar (Google AdMob)</h2>
+      <p>Trickivo ücretsizdir ve uygulama içi satın alma içermez. Haftalık sonuç ekranından sonra en fazla haftada bir kez reklam göstermek için <strong>Google AdMob</strong> kullanılır.</p>
+      <ul>
+        <li><strong>Kişiselleştirilmemiş reklam ve takip yok:</strong> Uygulama, iOS Uygulama Takip Şeffaflığı (ATT) izni istemez ve sizi başka uygulamalar ya da web siteleri genelinde takip etmez. Yalnızca kişiselleştirilmemiş reklamlar istenir.</li>
+        <li><strong>AdMob tarafından işlenebilecek veriler:</strong> Reklam gösterimi, dolandırıcılık önleme ve hata/performans ölçümü amacıyla Google AdMob SDK; cihaz tanımlayıcıları (ATT olmadan sınırlı kapsamda), IP adresi / yaklaşık konum, reklam etkileşim ve kullanım verileri ile çökme/tanılama verilerini işleyebilir.</li>
+        <li>İlgili bölgelerde (ör. AEA/Birleşik Krallık) geçerli yasal onay penceresi sunulur. Ayrıntılar için: <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Gizlilik Politikası</a>.</li>
+      </ul>
+
+      <h2>4. Çocukların Gizliliği</h2>
+      <p>Trickivo e-posta, telefon numarası veya gerçek kimlik bilgisi istemez. Bir çocuğa ait kişisel verinin bize iletildiğini düşünüyorsanız aşağıdaki adresten bizimle iletişime geçebilirsiniz.</p>
+
+      <h2>5. Değişiklikler ve İletişim</h2>
+      <p>Bu politika güncellendiğinde en güncel sürüm bu sayfada yayımlanır. Gizlilik ve veri silme talepleri için: <a href="mailto:roseappshelp@gmail.com">roseappshelp@gmail.com</a></p>
+    </section>
+
+    <section id="en" lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: December 13, 2026</p>
+      <p>This Privacy Policy explains how the <strong>Trickivo</strong> iOS app handles information. You do not need to create an account or provide an email address or password—you play with a nickname of your choice.</p>
+
+      <h2>1. Group Game Data (Apple iCloud)</h2>
+      <p>To sync the group game between friends, data is kept in the app's shared database on Apple's <strong>iCloud (CloudKit)</strong>. You need to be signed in to iCloud on your phone. The developer runs no separate game server.</p>
+      <ul>
+        <li><strong>What is stored:</strong> Your chosen nickname, the optional group name and prize text, mission check-offs, bust actions and reveal votes.</li>
+        <li><strong>Encryption:</strong> This data is written encrypted with a key derived from the group code. Anyone who knows the code can read the group's data, so share it only with friends and do not enter your real name or sensitive information.</li>
+      </ul>
+
+      <h2>2. Notifications, Deletion &amp; On-Device Data</h2>
+      <ul>
+        <li><strong>Notification server (Supabase, Sydney, Australia):</strong> If you allow notifications, your device push token, group code, seat number and language are stored there. When a notification is sent, the group name shown in it (or the group code) passes through the server and is not stored. Your nickname, missions and game actions are not sent to it. The game works without notification permission. Records not updated for 90 days are deleted.</li>
+        <li><strong>Leaving a group:</strong> <em>Settings → Leave group → Delete &amp; leave</em> removes the game records written by your iCloud account and this device's notification registration. When the host closes a group the group information is removed too; records written by other members may remain in iCloud until they leave.</li>
+        <li><strong>Stored on your device:</strong> Your nickname, language/audio settings, group codes and actions queued while offline; removed when you delete the app.</li>
+        <li>For further deletion requests, contact <a href="mailto:roseappshelp@gmail.com">roseappshelp@gmail.com</a>.</li>
+      </ul>
+
+      <h2>3. Advertising (Google AdMob)</h2>
+      <p>Trickivo is free to play and has no in-app purchases. It uses <strong>Google AdMob</strong> to show ads at most once per week, strictly after the weekly results screen.</p>
+      <ul>
+        <li><strong>Non-personalized ads &amp; no tracking:</strong> Trickivo does not request App Tracking Transparency (ATT) permission and does not track you across other companies' apps or websites. Only non-personalized ads are requested.</li>
+        <li><strong>Data processed by AdMob:</strong> For ad delivery, fraud prevention, and diagnostics, the Google AdMob SDK may collect device identifiers (without ATT cross-app tracking), IP address / coarse location, ad interaction and usage data, and crash/performance diagnostics.</li>
+        <li>Where legally required (such as the EEA/UK), a consent dialog is displayed. Learn more in <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>.</li>
+      </ul>
+
+      <h2>4. Children's Privacy</h2>
+      <p>Trickivo does not ask for real names, email addresses, or phone numbers. If you believe personal information from a child was sent to us, please contact us so we can remove it.</p>
+
+      <h2>5. Changes &amp; Contact</h2>
+      <p>We may update this Privacy Policy from time to time and publish the updated version on this page. Contact us at: <a href="mailto:roseappshelp@gmail.com">roseappshelp@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Trickivo · <a href="destek.html">Destek / Support</a> · <a href="mailto:roseappshelp@gmail.com">roseappshelp@gmail.com</a></p>
+  </footer>
+</body>
+</html>
